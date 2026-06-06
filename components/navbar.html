@@ -1,0 +1,82 @@
+<header class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top" style="opacity: 0.8">
+  <div class="container">
+    <a class="mt-5"></a>
+    <a class="navbar-brand" href="index.html">卡拉卡張 x 布萊恩黃 的雙人網站</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">首頁</a></li>
+        <!-- <li class="nav-item"><a class="nav-link" href="about.html">關於我</a></li> -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button"
+            data-bs-toggle="dropdown" aria-expanded="false">
+            介紹
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+            <li><a class="dropdown-item" href="index.html#about">雙人首頁</a></li>
+            <li>
+              <a class="dropdown-item" href="deepabout.html">更詳細的卡拉卡張</a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="brianfolio.html">深入的布萊恩黃</a>
+            </li>
+          </ul>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button"
+            data-bs-toggle="dropdown" aria-expanded="false">
+            快樂分享包
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+
+            <li>
+              <a class="dropdown-item" href="portfolio.html">卡拉卡張的作品彙整</a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="photowall.html">布萊恩黃的相片牆</a>
+            </li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="insidewebsite.html">網頁的裡面</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" style="cursor: pointer" data-bs-toggle="modal" data-bs-target="#exampleModal">內有好康</a>
+        </li>
+      </ul>
+      <button id="theme-toggle" class="btn btn-outline-light ms-3">
+        切換深/淺色
+      </button>
+
+      <li class="nav-item ms-lg-2">
+        <button class="btn btn-danger btn-sm" onclick="triggerTrollFeature()" style="font-weight: bolder; color: black">
+          不要按
+        </button>
+      </li>
+    </div>
+    <a class="mt-5"></a>
+  </div>
+</header>
+
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLabel">
+          請問你確定真的要去看好康嗎?
+        </h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body text-dark">真的是有好康喔！！</div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+          我不能看
+        </button>
+        <a href="goodshit.html" class="btn btn-primary">去看看好康！！</a>
+      </div>
+    </div>
+  </div>
+</div>

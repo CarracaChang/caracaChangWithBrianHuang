@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>作品集</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link href="css/chang_style.css" rel="stylesheet">
+    <style>
+        .hyperH {
+            text-shadow:
+                -5px 1px 3px pink,
+                5px 3px 3px orange;
+        }
+
+        .hyperP {
+            text-shadow:
+                -2px 1px 3px violet,
+                2px 3px 3px blueviolet;
+        }
+
+        .hyperP2 {
+            text-shadow:
+                -3px 2px 3px rgb(255, 200, 0),
+                2px 3px 3px rgb(121, 249, 155);
+        }
+
+        .hyperP3 {
+            text-shadow:
+                -1px -1px 0 #002fff,
+                1px -1px 0 #c800ff,
+                -1px 1px 0 #00b7ff,
+                1px 1px 0 #00ff2f;
+            color: beige;
+            font-weight: bolder;
+        }
+
+        .hyperP4 {
+            background: linear-gradient(135deg, rgba(0, 140, 110, 1) 20%, rgba(180, 164, 136, 1) 25%, rgba(239, 191, 173, 1) 30%, rgba(239, 191, 174, 1) 35%, rgba(238, 157, 131, 1) 50%, rgba(209, 55, 2, 1) 70%, rgba(163, 59, 137, 1) 85%, rgba(7, 88, 155, 1) 100%);
+            /* background-clip 要在背景的後面 */
+            -webkit-background-clip: text;
+            color: transparent;
+            font-weight: bolder;
+        }
+    </style>
+
+</head>
+
+<body class="d-flex flex-column min-vh-100 custom-bg-image-memecat">
+
+    <!-- 這邊給navbar -->
+    <div id="navbar-placeholder" class="sticky-top"></div>
+
+    <section>
+        <div class="container">
+            <hr>
+            <h1> 用了太多的bootstrap, 我突然有點想要返璞歸真</h1>
+            <p> 我想用css玩一些奇怪的字體，愈奇怪愈好</p>
+            <hr>
+
+            <div class="row mb-5">
+
+                <div class="col-3">
+                    <img src="images/ERP/ERP1.jpg" class="img-thumbnail img-fluid">
+                </div>
+                <div class="col-9">
+                    <h1 class="hyperH"> 作品1.散兵ERP</h1>
+                    <p class="hyperP"> 製作時期：大二(2024)</p>
+                    <p class="hyperP">目標：</p>
+                    <ol class="hyperP">
+                        <li>開發一款手機可以用的掃條碼器</li>
+                        <li>可以自訂義掃到的條碼代表的商品資訊</li>
+                        <li>並且附帶簡易的ERP功能</li>
+                    </ol>
+
+                    <p class="hyperP2"> 使用技術：</p>
+                    <ul class="hyperP2">
+                        <li>語言:kotlin</li>
+                        <li>資料儲存:嘿對，那時候我好傻好天真，不知道有個東西叫資料庫</li>
+                        <li>所以我用一個txt去CRUD這些東西</li>
+                        <li>然後再寫個算法去解析這個txt</li>
+                    </ul>
+
+                </div>
+                <div class="col-3">
+                    <img src="images/ERP/ERP3.jpg" class="img-thumbnail img-fluid">
+                </div>
+                <div class="col-3">
+                    <img src="images/ERP/ERP5.jpg" class="img-thumbnail img-fluid">
+                </div>
+                <div class="col-3">
+                    <img src="images/ERP/ERP6.jpg" class="img-thumbnail img-fluid">
+                </div>
+                <div class="col-3">
+                    <img src="images/ERP/ERP7.jpg" class="img-thumbnail img-fluid">
+                </div>
+
+                <hr>
+            </div>
+
+            <div class="row mb-5">
+
+                <div class="col-3">
+                    <img src="images/ptcgGeter/gter1.png" class="img-thumbnail img-fluid">
+                </div>
+                <div class="col-9">
+                    <h1 class="hyperP3"> 作品2.寶可夢爬蟲</h1>
+                    <p class="hyperP3"> 製作時期：大二(2024)</p>
+                    <p class="hyperP3">目標：</p>
+                    <ol class="hyperP3">
+                        <li>去pokecard網站爬一下大家都用什麼卡</li>
+                        <li>可以自定義要爬的關鍵字</li>
+                        <li>最後輸出成Excel</li>
+                    </ol>
+
+                    <p class="hyperP3"> 使用技術：</p>
+                    <ul class="hyperP3">
+                        <li>語言:Python</li>
+                        <li>介面:PyQt5</li>
+                        <li>庫:selenium(爬蟲)、pandas(輸出excel) </li>
+                    </ul>
+
+                </div>
+                <div class="col-1"></div>
+                <div class="col-5">
+                    <img src="images/ptcgGeter/gter2.png" class="img-thumbnail img-fluid">
+                </div>
+                <div class="col-5">
+                    <img src="images/ptcgGeter/gter3.png" class="img-thumbnail img-fluid">
+                </div>
+                <div class="col-1"></div>
+
+                <hr>
+            </div>
+
+            <div class="row mb-5">
+
+                <div class="col-3">
+                    <img src="images/tomarujanezo/tomarujanezo1.png" class="img-thumbnail img-fluid">
+                </div>
+                <div class="col-9">
+                    <h1 class="hyperP4"> 作品3.不能停下來</h1>
+                    <p class="hyperP4"> 製作時期：2025</p>
+                    <p class="hyperP4">目標：</p>
+                    <ul class="hyperP4">
+                        <li>我想做個彈幕遊戲</li>
+                        <li>然後還可以播影片過場的那種</li>
+                    </ul>
+
+                    <p class="hyperP4"> 使用技術：</p>
+                    <ul class="hyperP4">
+                        <li>語言:Processing + Java</li>
+                    </ul>
+
+                </div>
+                <div class="col-1"></div>
+                <div class="col-5">
+                    <img src="images/tomarujanezo/tomarujanezo1.png" class="img-thumbnail img-fluid">
+                </div>
+                <div class="col-5">
+                    <img src="images/tomarujanezo/tomarujanezo2.png" class="img-thumbnail img-fluid">
+                </div>
+                <div class="col-1"></div>
+
+                <div class="col-1"></div>
+                <div class="col-5">
+                    <img src="images/tomarujanezo/tomarujanezo3.png" class="img-thumbnail img-fluid">
+                </div>
+                <div class="col-5">
+                    <img src="images/tomarujanezo/tomarujanezo4.png" class="img-thumbnail img-fluid">
+                </div>
+                <div class="col-1"></div>
+                <div class="col-1"></div>
+                <div class="col-5">
+                    <img src="images/tomarujanezo/tomarujanezo5.png" class="img-thumbnail img-fluid">
+                </div>
+                <div class="col-5">
+                    <img src="images/tomarujanezo/tomarujanezo6.png" class="img-thumbnail img-fluid">
+                </div>
+                <div class="col-1"></div>
+                                <div class="col-1"></div>
+                <div class="col-5">
+                    <img src="images/tomarujanezo/tomarujanezo7.png" class="img-thumbnail img-fluid">
+                </div>
+                <div class="col-5">
+                    <img src="images/tomarujanezo/tomarujanezo8.png" class="img-thumbnail img-fluid">
+                </div>
+                <div class="col-1"></div>
+
+                <hr>
+            </div>
+
+    </section>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/chang_js.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>技術展示</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link href="css/chang_style.css" rel="stylesheet" />
+
+    <style>
+      /* 主標題綠色底線效果 */
+      .highlight-line {
+        border-bottom: 3px solid #20c997;
+        display: inline-block;
+        line-height: 1.2;
+      }
+
+      /* 亮綠色按鈕樣式 */
+      .btn-custom-green {
+        background-color: #20c997;
+        color: #000000;
+        font-weight: 600;
+        font-size: 0.85rem;
+        letter-spacing: 1px;
+        padding: 12px 28px;
+        border-radius: 4px;
+        border: none;
+        text-transform: uppercase;
+        text-decoration: none;
+        transition: all 0.3s ease;
+      }
+      .btn-custom-green:hover {
+        background-color: #1aa17a;
+        color: #000000;
+        box-shadow: 0 0 15px rgba(32, 201, 151, 0.4);
+      }
+
+      /* 卡牌顏色設計 */
+      .photo-card {
+        position: relative;
+        overflow: hidden;
+        border-radius: 8px;
+        transition: transform 0.3s ease;
+        height: 250px; /* 固定外框高度 */
+
+        /* 讓圖片在未 Hover 時完美置中 */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .photo-card:hover {
+        transform: scale(1.02);
+      }
+
+      /* 不破圖 */
+      .photo-card img {
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain !important;
+        padding: 25px;
+        width: auto;
+        height: auto;
+      }
+
+      /* 各技術的最合適底色 */
+      .card-js {
+        background-color: #f7df1e !important;
+      }
+      .card-bs {
+        background-color: #7952b3 !important;
+      }
+      .card-html {
+        background-color: #ffffff !important;
+      }
+
+      /* 文字說明遮罩層 */
+      .tech-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.75);
+
+        padding: 20px;
+        opacity: 0; /* 預設完全隱藏 */
+        transition: opacity 0.3s ease; /*平滑動畫 */
+      }
+
+      .photo-card:hover .tech-overlay {
+        opacity: 1;
+      }
+    </style>
+  </head>
+
+  <body class="d-flex flex-column min-vh-100">
+    <div id="navbar-placeholder" class="sticky-top"></div>
+
+    <main class="flex-grow-1">
+      <section class="custom-bg1 py-5 text-center">
+        <div class="container py-5">
+          <div class="row justify-content-center">
+            <div class="col-lg-8 col-md-10">
+              <h1 class="display-4 fw-bold mb-3">我們用了哪些技術在這個網頁上</h1>
+              <p class="lead text-muted mb-4 mx-auto" style="max-width: 650px">
+                這是智慧決策系統的期末作業，我跟我的組員一起用了課堂上學到的技術做了這個網頁。看看我們學到了什麼，點選以下的連結有驚喜。
+              </p>
+              <a
+                href="https://www.youtube.com/watch?v=JTPV3HATqIo"
+                class="btn btn-custom-green shadow-sm"
+                >沒有用的按鈕</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="custom-bg2 py-5">
+        <div class="container">
+          <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            <div class="col">
+              <a
+                href="https://developer.mozilla.org/zh-TW/docs/Web/JavaScript"
+                target="_blank"
+                class="photo-card card-js shadow-sm d-block"
+              >
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/JavaScript-logo.png/960px-JavaScript-logo.png"
+                  alt="JavaScript Logo"
+                />
+
+                <div
+                  class="tech-overlay text-white d-flex flex-column justify-content-center h-100 text-center"
+                >
+                  <h3 class="h5 fw-bold mb-2">JavaScript</h3>
+                  <p class="small mb-0 text-white-50">
+                    運用原生 JS 進行動態特效與 DOM 節點控制與全站主題切換邏輯。
+                  </p>
+                </div>
+              </a>
+            </div>
+
+            <div class="col">
+              <a
+                href="https://getbootstrap.com/"
+                target="_blank"
+                class="photo-card card-bs shadow-sm d-block"
+              >
+                <img
+                  src="https://www.drupal.org/files/project-images/b5-new-logo.png"
+                  alt="Bootstrap Logo"
+                />
+
+                <div
+                  class="tech-overlay text-white d-flex flex-column justify-content-center h-100 text-center"
+                >
+                  <h3 class="h5 fw-bold mb-2">Bootstrap 5</h3>
+                  <p class="small mb-0 text-white-50">
+                    導入現代化RWD網格系統，免去手刻直接在電腦手機與平板都看一樣。
+                  </p>
+                </div>
+              </a>
+            </div>
+
+            <div class="col">
+              <a
+                href="https://developer.mozilla.org/zh-TW/docs/Web/HTML"
+                target="_blank"
+                class="photo-card card-html shadow-sm d-block"
+              >
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6935wo8bLZh5FeafJEffqWKDOpNpx6UE5bg&s"
+                  alt="HTML5 Logo"
+                />
+
+                <div
+                  class="tech-overlay text-white d-flex flex-column justify-content-center h-100 text-center"
+                >
+                  <h3 class="h5 fw-bold mb-2">HTML5</h3>
+                  <p class="small mb-0 text-white-50">不是程式語言。</p>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="js/chang_js.js"></script>
+  </body>
+</html>

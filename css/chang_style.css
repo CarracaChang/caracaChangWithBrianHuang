@@ -1,0 +1,236 @@
+/* 輪播內圖片的比例與縮放行為 */
+.carousel-item img {
+    /* 長寬比例 */
+    aspect-ratio: 4 / 3;
+
+    /* 2. 圖片填滿空間的方式  */
+
+    /* 填滿整個區塊  */
+    /* 圖片會按比例放大縮小來填滿 16:9 的空間 */
+    object-fit: cover;
+
+    /* 完整顯示整張圖 */
+    /* object-fit: contain; */
+
+    background-color: #333;
+}
+
+
+.custom-bg1 {
+    background-color: #F1F7ED;
+    color: #3C474B;
+    transition: all 0.5s ease;
+    /* 轉場*/
+}
+
+.custom-bg1 h1 {
+    color: #162521;
+}
+
+.custom-bg1 p {
+    color: #3C474B;
+    font-weight: bolder;
+}
+
+/*  深色模式 */
+[data-bs-theme="dark"] .custom-bg1 {
+    background-color: #020711;
+    color: #e5e7eb;
+}
+
+[data-bs-theme="dark"] .custom-bg1 h1 {
+    color: #2374d6;
+}
+
+[data-bs-theme="dark"] .custom-bg1 p {
+    color: #e5e7eb;
+}
+
+/* BG2 */
+/* BG2 */
+/* BG2 */
+/* BG2 */
+.custom-bg2 {
+    background-color: #91C7B1;
+    color: #3C474B;
+    transition: all 0.5s ease;
+    /* 轉場時間*/
+}
+
+.custom-bg2 h1 {
+    color: #162521;
+}
+
+.custom-bg2 p {
+    color: #3C474B;
+    font-weight: bolder;
+}
+
+/*  深色模式 (當 html 標籤切換到 dark 時發動) */
+[data-bs-theme="dark"] .custom-bg2 {
+    background-color: #031333;
+    color: #2374d6;
+}
+
+[data-bs-theme="dark"] .custom-bg2 h2 {
+    color: #2374d6;
+    font-weight: bolder;
+}
+
+[data-bs-theme="dark"] .custom-bg2 p {
+    color: #e5e7eb;
+}
+
+/* BG2 END */
+/* BG2 END */
+/* BG2 END */
+/* BG2 END */
+
+
+.custom-bg3 {
+    background-color: #ffffff;
+    color: #000000;
+    transition: all 0.5s ease;
+    /* 轉場*/
+}
+
+.custom-bg3 h1 {
+    color: #000000;
+}
+
+.custom-bg3 p {
+    color: #000000;
+    font-weight: bolder;
+}
+
+/*  深色模式 */
+[data-bs-theme="dark"] .custom-bg3 {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+[data-bs-theme="dark"] .custom-bg3 h1 {
+    color: #606f82;
+}
+
+[data-bs-theme="dark"] .custom-bg3 p {
+    color: #ffffff;
+}
+
+
+/* 給手風琴用的 */
+.transparent-accordion {
+    /* 1. 把手風琴本體與按鈕的背景變透明 */
+    --bs-accordion-bg: transparent;
+    --bs-accordion-btn-bg: transparent;
+    --bs-accordion-active-bg: rgba(0, 0, 0, 0.05);
+    --bs-accordion-color: inherit;
+    --bs-accordion-btn-color: inherit;
+    --bs-accordion-active-color: inherit;
+    --bs-accordion-border-color: rgba(0, 0, 0, 0.1);
+}
+
+[data-bs-theme="dark"] .transparent-accordion {
+    --bs-accordion-active-bg: rgba(255, 255, 255, 0.05);
+    --bs-accordion-border-color: rgba(255, 255, 255, 0.1);
+}
+
+
+/* 我突然腦子有洞想在內容都做好以後，多套個圖片當背景 */
+
+/* 預設 (淺色模式) 的圖片背景 */
+.custom-bg-image {
+    /* 關鍵魔法在這裡：
+       1. 先疊加一層 85% 不透明的淺色 (rgba 的最後一個數字 0.85 就是透明度)
+       2. 再放上背景圖片
+    */
+    background-image: 
+        linear-gradient(rgba(241, 247, 237, 0.85), rgba(241, 247, 237, 0.85)), 
+        url('../images/icantseefuture.jpg'); /* ⚠️ 記得換成你真正的圖片路徑 */
+    
+    background-size: cover; /* 讓圖片填滿整個區塊 */
+    background-position: center; /* 圖片置中 */
+    
+    /* 滾動網頁時背景圖片會固定住 */
+    background-attachment: fixed; 
+
+    color: #3C474B;
+    transition: all 0.5s ease;
+}
+
+/* 深色模式的圖片背景 */
+[data-bs-theme="dark"] .custom-bg-image {
+    /* 深色模式時「半透明濾鏡」改成深黑色 (rgba(2, 7, 17, 0.85)) */
+    background-image: 
+        linear-gradient(rgba(2, 7, 17, 0.85), rgba(2, 7, 17, 0.85)), 
+        url('../images/icantseefuture.jpg'); /* 可選擇換圖 */
+        
+    color: #e5e7eb;
+}
+
+/* 下方Icon 欄位 */
+/* 讓 Icon 滑鼠移過去會放大 */
+.hover-icon {
+    display: inline-block; /* 必須是 block 系列才能被 transform 放大 */
+    transition: transform 1.3s ease;
+}
+
+.hover-icon:hover {
+    transform: scale(3.5); 
+}
+
+/* wawawa 的圖片背景 */
+.custom-bg-image-wawawa {
+    /* 關鍵魔法在這裡：
+       1. 先疊加一層 85% 不透明的淺色 (rgba 的最後一個數字 0.85 就是透明度)
+       2. 再放上你的背景圖片
+    */
+    background-image: 
+        linear-gradient(rgba(241, 247, 237, 0.7), rgba(241, 247, 237, 0.85)), 
+        url('../images/wawawa_highball.jpg'); 
+    
+    background-size: cover; /* 讓圖片填滿整個區塊 */
+    background-position: center; /* 圖片置中 */
+    
+    background-attachment: fixed; 
+
+    color: #3C474B;
+    transition: all 0.5s ease;
+}
+
+/* 深色模式的圖片背景 */
+[data-bs-theme="dark"] .custom-bg-image-wawawa {
+    /* 深色模式時，我們把上面那層「半透明濾鏡」改成深黑色 (rgba(2, 7, 17, 0.85)) */
+    background-image: 
+        linear-gradient(rgba(2, 7, 17, 0.7), rgba(2, 7, 17, 0.85)), 
+        url('../images/wawawa_highball.jpg'); 
+        
+    color: #e5e7eb;
+}
+
+.custom-bg-image-memecat {
+    /* 關鍵魔法在這裡：
+       1. 先疊加一層 85% 不透明的淺色 (rgba 的最後一個數字 0.85 就是透明度)
+       2. 再放上你的背景圖片
+    */
+    background-image: 
+        linear-gradient(rgba(241, 247, 237, 0.7), rgba(241, 247, 237, 0.85)), 
+        url('../images/weirdskills.webp'); 
+    
+    background-size: cover; /* 讓圖片填滿整個區塊 */
+    background-position: center; /* 圖片置中 */
+    background-attachment: fixed; 
+
+    color: #3C474B;
+    transition: all 0.5s ease;
+}
+
+/* 深色模式的圖片背景 */
+[data-bs-theme="dark"] .custom-bg-image-memecat {
+    /* 深色模式時，我們把上面那層「半透明濾鏡」改成深黑色 (rgba(2, 7, 17, 0.85)) */
+    background-image: 
+        linear-gradient(rgba(2, 7, 17, 0.7), rgba(2, 7, 17, 0.85)), 
+        url('../images/weirdskills.webp');
+        
+    color: #e5e7eb;
+}

@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="zh-TW">
+  <head>
+    <style>
+      .hover-card .hover-overlay {
+        opacity: 0;
+        background-color: rgba(0, 0, 0, 0.6); /* 黑色半透明遮罩 */
+        transition: opacity 0.3s ease-in-out; /* 淡入淡出動畫 */
+      }
+
+      .hover-card:hover .hover-overlay {
+        opacity: 1;
+      }
+
+      .hover-card img {
+        transition: transform 0.3s ease-in-out;
+      }
+      .hover-card:hover img {
+        transform: scale(1.05);
+      }
+    </style>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>關於布萊恩黃</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link href="css/chang_style.css" rel="stylesheet" />
+  </head>
+
+  <body class="d-flex flex-column min-vh-100 custom-bg3 ">
+    <div id="navbar-placeholder" class="sticky-top"></div>
+
+    <main class="flex-grow-1">
+      <section class="py-5">
+        <div class="container py-5">
+          <div class="row align-items-center">
+            <div class="col-md-6 mb-5 mb-md-0 pe-md-5">
+              <h4 class="fw-bold custom-bg3">Brian Huang</h4>
+              <h5 class="fw-bold mb-5 custom-bg3">布萊恩黃</h5>
+
+              <p class="mb-5 fw-bold" style="letter-spacing: 1px">
+                「Fatigue never killed anyone, but idleness ruins you.」
+              </p>
+
+              <div class="mb-5 lh-lg text-secondary">
+                <p class="mb-2">
+                  我原本生平無大志，但還是想成就什麼，陰錯陽差的成為雲端工程師。
+                </p>
+                <p class="mb-2">
+                  為了增加技能來讀軟創，有一些羞於見人的小專案。
+                </p>
+                <p class="mb-2">
+                  興趣是拍照但是我懶得拍照，喜好是玩遊戲但是我懶得玩遊戲。
+                </p>
+                <p class="mb-2">
+                  累不會死人，懶才會死人。拜託誰來救救拖延症末期的我吧。。
+                </p>
+              </div>
+
+              <p class="mt-5 fw-bold text-dark">求你了。</p>
+            </div>
+
+            <div class="col-md-6">
+              <img
+                src="images/brian/portrait.jpg"
+                alt="布萊恩"
+                class="img-fluid w-100 d-block"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <section class="py-5">
+        <div class="container-fluid px-md-5">
+          <div class="text-center mb-5">
+            <h6
+              class="fw-bold"
+              style="text-decoration: underline; text-underline-offset: 8px"
+            >
+              我去過這些國家，拍了一些照片，分享給你，希望能越拍越多。
+            </h6>
+          </div>
+
+          <div class="row g-1">
+            <div class="col-6 col-md-3">
+              <a
+                href="photowall.html#taiwan"
+                class="d-block text-decoration-none"
+              >
+                <div
+                  class="position-relative ratio ratio-1x1 bg-secondary hover-card overflow-hidden"
+                >
+                  <img
+                    src="images/brian/taiwan.jpeg"
+                    class="object-fit-cover w-100 h-100"
+                    alt="台灣"
+                  />
+                  <div
+                    class="hover-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center"
+                  >
+                    <h3
+                      class="text-white fw-bold m-0"
+                      style="letter-spacing: 2px"
+                    >
+                      Taiwan
+                    </h3>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-6 col-md-3">
+              <a
+                href="photowall.html#thailand"
+                class="d-block text-decoration-none"
+              >
+                <div
+                  class="position-relative ratio ratio-1x1 bg-secondary hover-card overflow-hidden"
+                >
+                  <img
+                    src="images/brian/thailand.jpeg"
+                    class="object-fit-cover w-100 h-100"
+                    alt="泰國"
+                  />
+                  <div
+                    class="hover-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center"
+                  >
+                    <h3
+                      class="text-white fw-bold m-0"
+                      style="letter-spacing: 2px"
+                    >
+                      Thailand
+                    </h3>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-6 col-md-3">
+              <a
+                href="photowall.html#malaysia"
+                class="d-block text-decoration-none"
+              >
+                <div
+                  class="position-relative ratio ratio-1x1 bg-secondary hover-card overflow-hidden"
+                >
+                  <img
+                    src="images/brian/malaysia.jpg"
+                    class="object-fit-cover w-100 h-100"
+                    alt="馬來西亞"
+                  />
+                  <div
+                    class="hover-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center"
+                  >
+                    <h3
+                      class="text-white fw-bold m-0"
+                      style="letter-spacing: 2px"
+                    >
+                      Malaysia
+                    </h3>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-6 col-md-3">
+              <a
+                href="photowall.html#japan"
+                class="d-block text-decoration-none"
+              >
+                <div
+                  class="position-relative ratio ratio-1x1 bg-secondary hover-card overflow-hidden"
+                >
+                  <img
+                    src="images/brian/japan.jpg"
+                    class="object-fit-cover w-100 h-100"
+                    alt="日本"
+                  />
+                  <div
+                    class="hover-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center"
+                  >
+                    <h3
+                      class="text-white fw-bold m-0"
+                      style="letter-spacing: 2px"
+                    >
+                      Japan
+                    </h3>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div id="footer-placeholder"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/chang_js.js"></script>
+  </body>
+</html>

@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="zh-TW">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>卡拉卡張 x 布萊恩黃</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+  <link href="css/chang_style.css" rel="stylesheet" />
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+  <!-- 這邊給navbar -->
+  <div id="navbar-placeholder" class="sticky-top"></div>
+
+  <main class="flex-grow-1">
+    <section class="custom-bg1 py-5 text-center">
+      <div class="container py-5">
+        <h1 class="display-4 fw-bold">您好，我們是卡拉卡張 & 布萊恩黃 </h1>
+        <p class="lead text-muted mb-4">
+          我們是輔大軟創的學生， <br />歡迎來到我們的網站！
+        </p>
+        <!-- <a href="#portfolio" class="btn btn-primary btn-lg"
+            >查看我的精選作品</a
+          > -->
+      </div>
+    </section>
+
+    <section id="about" class="custom-bg2 py-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-4 mb-4 mb-md-0 text-center">
+            <img src="images/profilePhoto1.png" alt="大頭貼" class="img-fluid rounded-circle shadow" />
+          </div>
+          <div class="col-md-8">
+            <h2 class="mb-4">關於卡拉卡張</h2>
+            <p>通常來說，我比較喜歡先自己用手刻一些東西，</p>
+            <p>等到真的刻到爆炸了修不好了，再趕緊找AI救命。</p>
+            <a type="button" class="btn btn-primary" href="deepabout.html">
+              更詳細的卡拉卡張</a>
+            <!--等一下我現在才發現原來<button>是不能href的喔 真的假的啦 bootstrap 真的假的啦 html 怎麼會這樣啦-->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about-brian" class="custom-bg3 py-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-8 order-2 order-md-1">
+            <h2 class="mb-4">關於布萊恩黃
+
+            </h2>
+            <p>
+              我是一名專注於系統架構與雲端技術的工程師，現在在軟創補充基本功。
+            </p>
+            <p>學了一些皮毛的 C、Ｐython、JS、Ｃ＋＋教授菜菜撈撈</p>
+            <a type="button" class="btn btn-primary" href="brianfolio.html">更了解布萊恩黃</a>
+          </div>
+
+          <div class="col-md-4 order-1 order-md-2 mb-4 mb-md-0 text-center">
+            <img src="images/brian/portrait.jpg" alt="布萊恩大頭貼" class="img-fluid rounded-circle shadow" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="custom-bg1 py-5">
+      <div class="container">
+        <h2 class="text-center mb-5">精選作品</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <div id="carouselERP" class="carousel carousel-dark slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                  <button type="button" data-bs-target="#carouselERP" data-bs-slide-to="0" class="active"></button>
+                  <button type="button" data-bs-target="#carouselERP" data-bs-slide-to="1"></button>
+                  <button type="button" data-bs-target="#carouselERP" data-bs-slide-to="2"></button>
+                  <button type="button" data-bs-target="#carouselERP" data-bs-slide-to="3"></button>
+                  <button type="button" data-bs-target="#carouselERP" data-bs-slide-to="4"></button>
+                  <button type="button" data-bs-target="#carouselERP" data-bs-slide-to="5"></button>
+                  <button type="button" data-bs-target="#carouselERP" data-bs-slide-to="6"></button>
+                </div>
+
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="images/ERP/ERP1.jpg" class="d-block w-100 card-img-top" alt="ERP 介面截圖 1" />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="images/ERP/ERP2.jpg" class="d-block w-100 card-img-top" alt="ERP 介面截圖 2" />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="images/ERP/ERP3.jpg" class="d-block w-100 card-img-top" alt="ERP 介面截圖 3" />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="images/ERP/ERP4.jpg" class="d-block w-100 card-img-top" alt="ERP 介面截圖 4" />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="images/ERP/ERP5.jpg" class="d-block w-100 card-img-top" alt="ERP 介面截圖 5" />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="images/ERP/ERP6.jpg" class="d-block w-100 card-img-top" alt="ERP 介面截圖 6" />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="images/ERP/ERP7.jpg" class="d-block w-100 card-img-top" alt="ERP 介面截圖 7" />
+                  </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselERP" data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselERP" data-bs-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+              <div class="card-body">
+                <h5 class="card-title">散兵ERP</h5>
+                <p class="card-text">
+                  使用 Android Studio + Kotlin 開發的 <br />
+                  可以掃條碼的迷你 ERP 系統
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <div id="carouselPTCG" class="carousel carousel-dark slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                  <button type="button" data-bs-target="#carouselPTCG" data-bs-slide-to="0" class="active"></button>
+                  <button type="button" data-bs-target="#carouselPTCG" data-bs-slide-to="1"></button>
+                  <button type="button" data-bs-target="#carouselPTCG" data-bs-slide-to="2"></button>
+                  <button type="button" data-bs-target="#carouselPTCG" data-bs-slide-to="3"></button>
+                </div>
+
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="images/ptcgGeter/gter1.png" class="d-block w-100 card-img-top" alt="PTCG爬蟲 介面截圖 1" />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="images/ptcgGeter/gter2.png" class="d-block w-100 card-img-top" alt="PTCG爬蟲 介面截圖 2" />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="images/ptcgGeter/gter3.png" class="d-block w-100 card-img-top" alt="PTCG爬蟲 介面截圖 3" />
+                  </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselPTCG" data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselPTCG" data-bs-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+              <div class="card-body">
+                <h5 class="card-title">PTCG排組爬蟲</h5>
+                <p class="card-text">
+                  使用 Python + selenium 開發的 <br />
+                  PTCG比賽排組爬蟲系統
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <div id="carouselOruga" class="carousel carousel-dark slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                  <button type="button" data-bs-target="#carouselOruga" data-bs-slide-to="0" class="active"></button>
+                  <button type="button" data-bs-target="#carouselOruga" data-bs-slide-to="1"></button>
+                  <button type="button" data-bs-target="#carouselOruga" data-bs-slide-to="2"></button>
+                  <button type="button" data-bs-target="#carouselOruga" data-bs-slide-to="3"></button>
+                  <button type="button" data-bs-target="#carouselOruga" data-bs-slide-to="4"></button>
+                  <button type="button" data-bs-target="#carouselOruga" data-bs-slide-to="5"></button>
+                  <button type="button" data-bs-target="#carouselOruga" data-bs-slide-to="6"></button>
+                  <button type="button" data-bs-target="#carouselOruga" data-bs-slide-to="7"></button>
+                  <button type="button" data-bs-target="#carouselOruga" data-bs-slide-to="8"></button>
+                </div>
+
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="images/tomarujanezo/tomarujanezo1.png" class="d-block w-100 card-img-top"
+                      alt=" 不能停下來啊 1" />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="images/tomarujanezo/tomarujanezo2.png" class="d-block w-100 card-img-top"
+                      alt=" 不能停下來啊 2" />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="images/tomarujanezo/tomarujanezo3.png" class="d-block w-100 card-img-top"
+                      alt=" 不能停下來啊 3" />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="images/tomarujanezo/tomarujanezo3.png" class="d-block w-100 card-img-top"
+                      alt=" 不能停下來啊 4" />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="images/tomarujanezo/tomarujanezo4.png" class="d-block w-100 card-img-top"
+                      alt=" 不能停下來啊 5" />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="images/tomarujanezo/tomarujanezo5.png" class="d-block w-100 card-img-top"
+                      alt=" 不能停下來啊 6" />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="images/tomarujanezo/tomarujanezo6.png" class="d-block w-100 card-img-top"
+                      alt=" 不能停下來啊 7" />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="images/tomarujanezo/tomarujanezo7.png" class="d-block w-100 card-img-top"
+                      alt=" 不能停下來啊 8" />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="images/tomarujanezo/tomarujanezo8.png" class="d-block w-100 card-img-top"
+                      alt=" 不能停下來啊 9" />
+                  </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselOruga"
+                  data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselOruga"
+                  data-bs-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+              <div class="card-body">
+                <h5 class="card-title">不能停下來啊</h5>
+                <p class="card-text">
+                  使用 JAVA + Processing 開發的 <br />
+                  不能夠停下來的遊戲
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 mt-4 text-center">
+          <a type="button" class="btn btn-primary" href="portfolio.html">
+            更詳細的作品介紹</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="custom-bg2 py-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-8">
+            <h2 class="mb-4">卡拉卡張的技能包</h2>
+            <ul>
+              <li>
+                <p>前端: HTML、CSS、Bootstrap(還在學)</p>
+              </li>
+              <li>
+                <p>後端: Java、Kotlin、Python(還在學)</p>
+              </li>
+              <li>
+                <p>後端框架: Spring Boots(還在學)</p>
+              </li>
+              <li>
+                <p>資料庫: MySQL、postgresql(還在學)</p>
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-4 mb-4 mb-md-0 text-center">
+            <img src="images/weirdskills.webp" alt="大頭貼" class="img-fluid rounded-circle shadow" style="
+                  filter: blur(1.5px) drop-shadow(0 0 20px rgba(0, 0, 0, 1));
+                  border: 10px solid transparent;
+                " />
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="skills-brian" class="custom-bg3 py-5">
+      <div class="container">
+
+        <div class="row align-items-center">
+          <div class="col-md-4 mb-4 mb-md-0 text-center">
+            <img src="images/brian/orig.jpeg" alt="技能示意圖" class="img-fluid rounded-circle shadow" style="
+                  filter: blur(1.5px) drop-shadow(0 0 20px rgba(0, 0, 0, 1));
+                  border: 10px solid transparent;
+                " />
+          </div>
+          <div class="col-md-8">
+            <h2 class="mb-4">布萊恩的技能包</h2>
+            <ul>
+              <li>
+                <p>雲端基礎設施: AWS、Azure、GCP</p>
+              </li>
+              <li>
+                <p>程式語言與腳本: Python、Java、C、JavaScript(皮毛)</p>
+              </li>
+              <li>
+                <p>
+                  系統架構與搬遷: 企業級地端上雲規劃、核心系統搬遷、Landing
+                  Zone 建置
+                </p>
+              </li>
+              <li>
+                <p>專案管理: 雲端資安合規、架構標準化與進度控管</p>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <section class="py-5 custom-bg1">
+      <div class="container">
+        <h1 class="mb-4 fw-bold">聯絡卡拉卡張!</h1>
+
+        <div class="d-flex gap-4 fs-1 mb-4">
+          <a href="#" class="text-dark hover-icon" onclick="
+                alert('我沒在用facebook');
+                return false;
+              ">
+            <i class="bi bi-facebook" style="color: #1877f2"></i>
+          </a>
+
+          <a href="https://www.youtube.com/@Cararaca" target="_blank" class="text-dark hover-icon">
+            <i class="bi bi-youtube text-danger"></i>
+          </a>
+
+          <a href="https://www.twitch.tv/cararaca" target="_blank" class="text-dark hover-icon">
+            <i class="bi bi-twitch" style="color: #9146ff"></i>
+          </a>
+
+          <a href="https://x.com/cararacachang" target="_blank" class="text-dark hover-icon">
+            <i class="bi bi-twitter-x"></i>
+          </a>
+        </div>
+        <h2>
+          或者，你可以考慮用Email <br />
+          <a href="mailto:dynamo3024@gmail.com"> dynamo3024@gmail.com </a>
+        </h2>
+      </div>
+    </section>
+  </main>
+
+  <!-- <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 卡拉卡張 & 布萊恩黃. All rights reserved.</p>
+        </div>
+    </footer> -->
+
+  <!-- 挖個洞給footer -->
+  <div id="footer-placeholder"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/chang_js.js"></script>
+</body>
+
+</html>
